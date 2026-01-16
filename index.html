@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="hero">
+    <h1>AgroGuard AI</h1>
+    <p>The Future of Smart AI-Based Agriculture is Here.</p>
+    <p style="font-size: 1.1rem; opacity: 0.9;">AI-powered plant disease detection, crop advisory, multilingual chatbot, and marketplace.</p>
+    <div style="margin-top: 2rem;">
+        <a href="{{ url_for('detection') }}" class="btn btn-large">Try Prediction</a>
+        <a href="{{ url_for('dashboard') }}" class="btn btn-large" style="background: white; color: var(--primary-color);">Dashboard</a>
+        <a href="#" class="btn btn-large" style="background: transparent; border: 2px solid white;">Login</a>
+    </div>
+</div>
+
+<div class="grid">
+    <div class="card" style="text-align: center;">
+        <div class="feature-icon" style="color: var(--secondary-color);"><i class="fas fa-camera"></i></div>
+        <h2>Disease Detection</h2>
+        <p>Universal support for ALL crops. Upload any plant leaf image and get instant diagnosis, severity analysis, and treatment plans.</p>
+        <a href="{{ url_for('detection') }}" class="btn">Scan Now</a>
+    </div>
+    
+    <div class="card" style="text-align: center;">
+        <div class="feature-icon" style="color: #2196f3;"><i class="fas fa-cloud-sun"></i></div>
+        <h2>Real-time Weather</h2>
+        <p>Live data via Google Weather API. Get temperature, humidity, and rainfall alerts specifically for your farm location.</p>
+        <a href="{{ url_for('dashboard') }}" class="btn">Check Weather</a>
+    </div>
+
+    <div class="card" style="text-align: center;">
+        <div class="feature-icon" style="color: #ff9800;"><i class="fas fa-shopping-basket"></i></div>
+        <h2>Marketplace</h2>
+        <p>Sell your harvest directly to companies for higher income. No middlemen. Buy high-quality seeds and pesticides at best prices.</p>
+        <a href="{{ url_for('marketplace') }}" class="btn">Open Market</a>
+    </div>
+</div>
+
+<div class="card" style="background-color: #e3f2fd; border-left: 5px solid #2196f3;">
+    <h3><i class="fas fa-info-circle"></i> Direct Farmer-to-Company Flow</h3>
+    <p>Our platform eliminates middlemen, ensuring farmers get 100% transparency and higher profit margins. Companies can browse listed crops and contact farmers directly.</p>
+</div>
+
+<div class="future-scope card">
+    <h3><i class="fas fa-forward"></i> Future Scope & Roadmap</h3>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+        <div>
+            <i class="fas fa-microchip"></i> <strong>IoT Integration</strong>
+            <p><small>Soil moisture, pH, and fertility sensors coming soon.</small></p>
+        </div>
+        <div>
+            <i class="fas fa-language"></i> <strong>Gemini AI</strong>
+            <p><small>Multilingual NLP for voice-based chatbot in 20+ languages.</small></p>
+        </div>
+        <div>
+            <i class="fas fa-chart-line"></i> <strong>Predictive Analytics</strong>
+            <p><small>AI-based yield prediction and market price forecasting.</small></p>
+        </div>
+        <div>
+            <i class="fas fa-university"></i> <strong>Govt. Integration</strong>
+            <p><small>Direct access to government subsidies and schemes.</small></p>
+        </div>
+    </div>
+</div>
+{% endblock %}

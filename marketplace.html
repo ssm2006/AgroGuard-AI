@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card" style="text-align: center; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white; border: none;">
+    <h2 style="color: white; margin-bottom: 0.5rem;"><i class="fas fa-store"></i> AgroGuard Marketplace</h2>
+    <p style="font-size: 1.2rem; opacity: 0.9;">Bridging the gap between Farmers and Industry.</p>
+</div>
+
+<div class="marketplace-section">
+    <!-- BUY SECTION -->
+    <div class="card">
+        <h3 style="border-bottom: 2px solid var(--accent-color); padding-bottom: 0.5rem;">
+            <i class="fas fa-shopping-cart"></i> Buy Supplies
+        </h3>
+        <p><small>High-quality inputs for your farm.</small></p>
+        
+        <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem;">
+            <div class="weather-box" style="text-align: left; display: flex; justify-content: space-between; align-items: center; background: white; border: 1px solid #ddd;">
+                <div>
+                    <strong style="font-size: 1.1rem;">Hybrid Corn Seeds</strong><br>
+                    <span style="color: var(--primary-color); font-weight: bold;">$45.00</span> <small>/ 10kg Bag</small>
+                </div>
+                <button class="btn" onclick="alert('Demo: Added to cart!')">Buy Now</button>
+            </div>
+
+            <div class="weather-box" style="text-align: left; display: flex; justify-content: space-between; align-items: center; background: white; border: 1px solid #ddd;">
+                <div>
+                    <strong style="font-size: 1.1rem;">Bio-Fertilizer (NPK 10-10-10)</strong><br>
+                    <span style="color: var(--primary-color); font-weight: bold;">$30.00</span> <small>/ 50kg Bag</small>
+                </div>
+                <button class="btn" onclick="alert('Demo: Added to cart!')">Buy Now</button>
+            </div>
+
+            <div class="weather-box" style="text-align: left; display: flex; justify-content: space-between; align-items: center; background: white; border: 1px solid #ddd;">
+                <div>
+                    <strong style="font-size: 1.1rem;">Natural Pest Control Spray</strong><br>
+                    <span style="color: var(--primary-color); font-weight: bold;">$18.50</span> <small>/ 1L Bottle</small>
+                </div>
+                <button class="btn" onclick="alert('Demo: Added to cart!')">Buy Now</button>
+            </div>
+            
+            <div class="weather-box" style="text-align: left; display: flex; justify-content: space-between; align-items: center; background: white; border: 1px solid #ddd;">
+                <div>
+                    <strong style="font-size: 1.1rem;">Premium Wheat Seeds</strong><br>
+                    <span style="color: var(--primary-color); font-weight: bold;">$25.00</span> <small>/ 10kg Bag</small>
+                </div>
+                <button class="btn" onclick="alert('Demo: Added to cart!')">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SELL SECTION -->
+    <div class="card">
+        <h3 style="border-bottom: 2px solid var(--accent-color); padding-bottom: 0.5rem;">
+            <i class="fas fa-hand-holding-usd"></i> Sell Your Harvest
+        </h3>
+        <p><small>List your crops for direct purchase by companies. <strong>No Middlemen. 100% Transparency.</strong></small></p>
+        
+        <form id="sellForm" style="margin-top: 1.5rem;">
+            <div class="form-group">
+                <label><i class="fas fa-seedling"></i> Crop Name</label>
+                <input type="text" name="crop_name" required placeholder="e.g. Organic Basmati Rice">
+            </div>
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                    <label><i class="fas fa-weight-hanging"></i> Quantity (Qtls)</label>
+                    <input type="number" name="quantity" required placeholder="e.g. 100">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-tag"></i> Price/Qtl ($)</label>
+                    <input type="number" name="price" required placeholder="e.g. 50">
+                </div>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-building"></i> Select Preferred Company</label>
+                <select name="company_name">
+                    <option value="AgroCorp Global">AgroCorp Global</option>
+                    <option value="GreenEarth Foods">GreenEarth Foods</option>
+                    <option value="DirectFarm Logistics">DirectFarm Logistics</option>
+                    <option value="PureHarvest Industries">PureHarvest Industries</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-large" style="width: 100%; margin: 0; padding: 15px;">
+                <i class="fas fa-check-circle"></i> Submit Listing
+            </button>
+        </form>
+        
+        <div id="sellMessage" style="display: none; margin-top: 1.5rem; padding: 1rem; background: #e8f5e9; border-radius: 8px; border-left: 5px solid var(--primary-color);">
+            <i class="fas fa-check-circle" style="color: var(--primary-color);"></i> <span id="msgText"></span>
+        </div>
+    </div>
+</div>
+
+<div class="card" style="margin-top: 2rem; background: #fff3e0;">
+    <h3><i class="fas fa-shield-alt"></i> Why Sell With Us?</h3>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+        <div style="text-align: center;">
+            <i class="fas fa-user-slash fa-2x" style="color: #e65100;"></i>
+            <p><strong>No Middlemen</strong><br><small>Direct deals with companies.</small></p>
+        </div>
+        <div style="text-align: center;">
+            <i class="fas fa-dollar-sign fa-2x" style="color: #e65100;"></i>
+            <p><strong>Higher Income</strong><br><small>Get the best market rates.</small></p>
+        </div>
+        <div style="text-align: center;">
+            <i class="fas fa-file-contract fa-2x" style="color: #e65100;"></i>
+            <p><strong>Transparency</strong><br><small>Clear terms and pricing.</small></p>
+        </div>
+    </div>
+</div>
+{% endblock %}

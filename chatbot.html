@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card" style="max-width: 800px; margin: 0 auto;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+        <h2 style="margin: 0;"><i class="fas fa-robot"></i> AI Farm Assistant</h2>
+        <span class="tag tag-low">Online</span>
+    </div>
+    <p>Get instant answers to your farming queries. Support for multiple crops and common issues.</p>
+    
+    <div class="chat-container">
+        <div id="chatBox" class="chat-box">
+            <div class="message bot-msg">
+                Namaste! I am your AgroGuard AI Assistant. <br><br>
+                You can ask me questions like:<br>
+                • <i>"Tomato leaves turning yellow"</i><br>
+                • <i>"Best fertilizer for wheat"</i><br>
+                • <i>"How much water for rice"</i>
+            </div>
+        </div>
+        
+        <div class="input-group">
+            <input type="text" id="chatInput" placeholder="Type your question here..." autocomplete="off">
+            <button id="sendBtn" class="btn" style="padding: 12px 30px;">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+    
+    <div class="future-scope" style="margin-top: 2rem; background: #e3f2fd; border-left: 4px solid #2196f3; padding: 1rem;">
+        <p style="margin: 0; font-size: 0.9rem;">
+            <strong><i class="fas fa-brain"></i> AI Evolution:</strong> 
+            This chatbot is currently in demo mode. Future versions will integrate <strong>Google Gemini AI</strong> for advanced multilingual support, allowing you to speak in your local dialect and get expert guidance.
+        </p>
+    </div>
+</div>
+{% endblock %}
